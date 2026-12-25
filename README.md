@@ -1,6 +1,6 @@
-[![HAO WU · 白菜和家里的十七、五一](./cover.jpg)](https://0xbaic001.github.io/)
+[![Baic 白菜 · 十七和五一](./cover.jpg?v=baic)](https://0xbaic001.github.io/)
 
-**我是吴昊，朋友都叫我白菜。** 2027 届，在杭州找 AI 应用交付（FDE）和技术售前的工作。
+**我是 Baic，叫我白菜就好。** 2027 届，在杭州找 AI 应用交付（FDE）和技术售前的工作。
 
 [个人网站](https://0xbaic001.github.io/)　 /　 [一页简历](https://0xbaic001.github.io/hao-wu.pdf)　 /　 [联系我](mailto:bgu436475@gmail.com)
 
