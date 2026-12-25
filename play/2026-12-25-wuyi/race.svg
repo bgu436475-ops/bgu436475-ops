@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 820 444" width="820" height="444" role="img" aria-labelledby="raceTitle raceDesc">
+<title id="raceTitle">五一的一秒赛跑</title>
+<desc id="raceDesc">每秒更新20次，追与逃分别跑60和80像素。每秒更新60次，两边各跑60像素。动画慢放，每步取整。</desc>
+<defs><g id="runner" shape-rendering="crispEdges" transform="scale(2)">
+<path fill="#1b1922" d="M-13 -12h4v2h3v2H6v-2h3v-2h4V6h-2v3H7v2H-7V9h-4V6h-2Z"/>
+<path fill="#ca9061" d="M-11 -9h2v2h3v1H6v-1h3v-2h2V5H9v2H6v2H-6V7h-3V5h-2Z"/>
+<path fill="#633f32" d="M-2 -6h4v5h-4zM-7 -6h3v3h-3zM4 -6h3v3H4zM-11 2h3v2h-3zM8 2h3v2H8z"/>
+<path fill="#fff1d8" d="M-6 4H6v3H4V9h-8V7h-2Z"/>
+<path fill="#171621" d="M-8 -1h5v4h-5zM3 -1h5v4H3zM-2 4h4v2h-4Z"/>
+<path fill="#d9f697" d="M-7 -1h2v3h-2zM4 -1h2v3H4z"/>
+</g></defs>
+<style>
+text{font-family:system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif}
+.num{font-family:ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.run60{animation:short 5s linear infinite}
+.run80{animation:long 5s linear infinite}
+.bar{animation:fillTrack 5s linear infinite}
+.hop{animation:hop .42s ease-in-out infinite}
+}
+@keyframes short{0%,10%{transform:translateX(-381px)}64%,100%{transform:translateX(0)}}
+@keyframes long{0%,10%{transform:translateX(-508px)}64%,100%{transform:translateX(0)}}
+@keyframes fillTrack{0%,10%{transform:scaleX(0)}64%,100%{transform:scaleX(1)}}
+@keyframes hop{0%,100%{transform:translateY(1px)}50%{transform:translateY(-3px)}}
+</style>
+<rect width="820" height="444" rx="17" fill="#fffaf0"/>
+<path fill="#1748f2" d="M0 16Q0 0 16 0h788q16 0 16 16v1H0Z"/>
+<text x="32" y="60" font-size="17" font-weight="800" fill="#171a29" class="num">WU YI / 01</text>
+<path stroke="#d2d0c9" stroke-width="1.5" stroke-dasharray="4 6" d="M191 78v326"/><text x="191" y="61" text-anchor="middle" class="num" fill="#605d60" font-size="20">0</text>
+<path stroke="#d2d0c9" stroke-width="1.5" stroke-dasharray="4 6" d="M318 78v326"/><text x="318" y="61" text-anchor="middle" class="num" fill="#605d60" font-size="20">20</text>
+<path stroke="#d2d0c9" stroke-width="1.5" stroke-dasharray="4 6" d="M445 78v326"/><text x="445" y="61" text-anchor="middle" class="num" fill="#605d60" font-size="20">40</text>
+<path stroke="#d2d0c9" stroke-width="1.5" stroke-dasharray="4 6" d="M572 78v326"/><text x="572" y="61" text-anchor="middle" class="num" fill="#605d60" font-size="20">60</text>
+<path stroke="#d2d0c9" stroke-width="1.5" stroke-dasharray="4 6" d="M699 78v326"/><text x="699" y="61" text-anchor="middle" class="num" fill="#605d60" font-size="20">80</text>
+<text x="788" y="60" text-anchor="end" fill="#605d60" font-size="18" class="num">px</text>
+<path d="M28 237H792" stroke="#d6d2c9" stroke-width="2"/>
+<rect x="28" y="78" width="125" height="36" rx="7" fill="#171a29"/><text x="90" y="103" text-anchor="middle" font-weight="700" font-size="20" fill="#fffaf0">20 次 / 秒</text>
+<g transform="translate(0 144)">
+<text x="34" y="8" fill="#171a29" font-size="23" font-weight="700">追鼠标</text>
+<path d="M191 0h508" stroke="#e5e0d6" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(191 0)">
+<g class="bar" style="color:#171a29"><path d="M0 0H381" stroke="currentColor" stroke-width="10"/></g>
+<g transform="translate(381 0)"><g class="run60"><g class="hop"><use xlink:href="#runner"/></g></g></g>
+</g><text x="789" y="10" text-anchor="end" class="num" fill="#171a29" font-size="29" font-weight="bold">60</text></g>
+<g transform="translate(0 204)">
+<text x="34" y="8" fill="#1748f2" font-size="23" font-weight="700">往外跑</text>
+<path d="M191 0h508" stroke="#e5e0d6" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(191 0)">
+<g class="bar" style="color:#1748f2"><path d="M0 0H508" stroke="currentColor" stroke-width="10"/></g>
+<g transform="translate(508 0)"><g class="run80"><g class="hop"><use xlink:href="#runner"/></g></g></g>
+</g><text x="789" y="10" text-anchor="end" class="num" fill="#1748f2" font-size="29" font-weight="bold">80</text></g>
+<rect x="28" y="253" width="125" height="36" rx="7" fill="#171a29"/><text x="90" y="278" text-anchor="middle" font-weight="700" font-size="20" fill="#fffaf0">60 次 / 秒</text>
+<g transform="translate(0 322)">
+<text x="34" y="8" fill="#171a29" font-size="23" font-weight="700">追鼠标</text>
+<path d="M191 0h508" stroke="#e5e0d6" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(191 0)">
+<g class="bar" style="color:#171a29"><path d="M0 0H381" stroke="currentColor" stroke-width="10"/></g>
+<g transform="translate(381 0)"><g class="run60"><g class="hop"><use xlink:href="#runner"/></g></g></g>
+</g><text x="789" y="10" text-anchor="end" class="num" fill="#171a29" font-size="29" font-weight="bold">60</text></g>
+<g transform="translate(0 382)">
+<text x="34" y="8" fill="#1748f2" font-size="23" font-weight="700">往外跑</text>
+<path d="M191 0h508" stroke="#e5e0d6" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(191 0)">
+<g class="bar" style="color:#1748f2"><path d="M0 0H381" stroke="currentColor" stroke-width="10"/></g>
+<g transform="translate(381 0)"><g class="run60"><g class="hop"><use xlink:href="#runner"/></g></g></g>
+</g><text x="789" y="10" text-anchor="end" class="num" fill="#1748f2" font-size="29" font-weight="bold">60</text></g>
+</svg>
