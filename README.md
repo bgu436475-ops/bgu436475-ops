@@ -1,0 +1,26 @@
+[![HAO WU · 白菜和家里的十七、五一](./cover.jpg)](https://0xbaic001.github.io/)
+
+**我是吴昊，朋友都叫我白菜。** 2027 届，在杭州找 AI 应用交付（FDE）和技术售前的工作。
+
+[个人网站](https://0xbaic001.github.io/)　 /　 [一页简历](https://0xbaic001.github.io/hao-wu.pdf)　 /　 [联系我](mailto:bgu436475@gmail.com)
+
+我学高分子材料。实习时，为了算清一副眼镜能赚多少钱，我跟运营同事把整批运费摊到每件货上。后来，我们把这笔账搬进了商品工作台。[把运费从 600 改到 900，看看单件毛利会变多少。](https://0xbaic001.github.io/#case-store)
+
+### 有一单，我的规则没拦住
+
+> “标准款返单 300 件，价格还在有效期。旧模具已停用，技术部需要先确认能否复产。”
+
+资料齐、标准件、价格有效。三项检查都过了，偏偏漏了模具还能不能用。
+
+我把这笔模拟订单放进了 [QuoteCheck](https://github.com/bgu436475-ops/fde-workflow-advisor/tree/main/quotecheck)。点开 [第 11 单](https://0xbaic001.github.io/quotecheck.html#Q011)，把「报价草稿」改成「技术核价」，看看还有几单跟人工判断不一样。
+
+### 另外几件我做过的事
+
+| 项目 | 可以看什么 |
+| --- | --- |
+| [工厂询价](https://github.com/bgu436475-ops/fde-workflow-advisor/blob/main/examples/factory-quotation/diagnosis.md) | 销售拿到一张没标全尺寸的图，要先问客户什么？[试着接一单](https://0xbaic001.github.io/#case-quote) |
+| [AI 新闻 Bot](https://github.com/bgu436475-ops/Baic-AI-Message-Bot) | 同一条新闻被五家媒体转载，怎么让飞书日报只发一次？ |
+| [竞品分析工具](https://github.com/bgu436475-ops/codex-competitive-analysis-skill/blob/main/examples/cursor/comparison.md) | 同一道题，两份 Cursor 竞品报告。哪些功能上手试过，哪些只在文档里见过？ |
+| [五一桌宠](https://github.com/bgu436475-ops/wuyi-desktop-pet) | 封面右下角那只狸花猫。她在我桌面上追鼠标，也会自己跑开。 |
+
+戴蓝色眼镜的是十七。骑过两次百公里的是我，骑行眼镜倒是他戴着更帅。
