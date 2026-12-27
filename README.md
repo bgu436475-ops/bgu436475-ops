@@ -26,5 +26,5 @@
 戴蓝色眼镜的是十七。骑过两次百公里的是我，骑行眼镜倒是他戴着更帅。
 
 <!-- baic-play:start -->
-[10 个人订骑行服，报价单怎么多了 16,380 元？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2026-12-26-jersey)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
+[少抓一条新闻，怎么反而多留了一条？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2026-12-27-news-trap)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
 <!-- baic-play:end -->
