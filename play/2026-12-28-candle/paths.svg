@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="从 27.00 秒开始，一秒内的四笔成交。A 先到 106 再到 94，B 先到 94 再到 106。" width="820" height="370" viewBox="0 0 820 370">
+<title>从 27.00 秒开始，一秒内的四笔成交。A 先到 106 再到 94，B 先到 94 再到 106。</title>
+<rect width="820" height="370" rx="16" fill="#101c30"/>
+<g font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+ .sweep {animation:draw 5s linear infinite;transform-box:fill-box;transform-origin:left center}
+ @keyframes draw {0%,8%{transform:scaleX(0)} 68%,100%{transform:scaleX(1)}}
+}
+</style>
+<path d="M410 22L410 350" stroke="#3c4860" stroke-width="2" />
+<text x="31" y="44" text-anchor="start" font-size="29" font-weight="800" fill="#8fbaff">A   ↑  106</text>
+<text x="376" y="43" text-anchor="end" font-size="17" font-weight="500" fill="#ccd7e8">27.00 – 27.75 s</text>
+<path d="M31 113L378 113" stroke="#688fea" stroke-width="1.6" stroke-dasharray="6 6"/>
+<path d="M31 263L378 263" stroke="#e78a69" stroke-width="1.6" stroke-dasharray="6 6"/>
+<defs><clipPath id="clip0"><rect x="55" y="60" width="300" height="262" class="sweep"/></clipPath></defs>
+<polyline points="55,188 155,98 255,278 355,158" fill="none" stroke="#596379" stroke-width="3"/>
+<polyline points="55,188 155,98 255,278 355,158" clip-path="url(#clip0)" stroke-linejoin="round" stroke="#8fbaff" fill="none" stroke-width="5"/>
+<circle cx="55" cy="188" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="55" y="170" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">100</text>
+<text x="55" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.00</text>
+<circle cx="155" cy="98" r="10" fill="#8fbaff" stroke="#101c30" stroke-width="2"/>
+<text x="155" y="80" text-anchor="middle" font-size="23" font-weight="700" fill="#8fbaff">106</text>
+<text x="155" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.25</text>
+<circle cx="255" cy="278" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="255" y="310" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">94</text>
+<text x="255" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.50</text>
+<circle cx="355" cy="158" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="355" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">102</text>
+<text x="355" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.75</text>
+<text x="441" y="44" text-anchor="start" font-size="29" font-weight="800" fill="#ff946e">B   ↓  94</text>
+<text x="786" y="43" text-anchor="end" font-size="17" font-weight="500" fill="#ccd7e8">27.00 – 27.75 s</text>
+<path d="M441 113L788 113" stroke="#688fea" stroke-width="1.6" stroke-dasharray="6 6"/>
+<path d="M441 263L788 263" stroke="#e78a69" stroke-width="1.6" stroke-dasharray="6 6"/>
+<defs><clipPath id="clip1"><rect x="465" y="60" width="300" height="262" class="sweep"/></clipPath></defs>
+<polyline points="465,188 565,278 665,98 765,158" fill="none" stroke="#596379" stroke-width="3"/>
+<polyline points="465,188 565,278 665,98 765,158" clip-path="url(#clip1)" stroke-linejoin="round" stroke="#ff946e" fill="none" stroke-width="5"/>
+<circle cx="465" cy="188" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="465" y="170" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">100</text>
+<text x="465" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.00</text>
+<circle cx="565" cy="278" r="10" fill="#ff946e" stroke="#101c30" stroke-width="2"/>
+<text x="565" y="310" text-anchor="middle" font-size="23" font-weight="700" fill="#ff946e">94</text>
+<text x="565" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.25</text>
+<circle cx="665" cy="98" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="665" y="80" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">106</text>
+<text x="665" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.50</text>
+<circle cx="765" cy="158" r="6" fill="#fbfaf5" stroke="#101c30" stroke-width="2"/>
+<text x="765" y="140" text-anchor="middle" font-size="23" font-weight="700" fill="#fbfaf5">102</text>
+<text x="765" y="348" text-anchor="middle" font-size="19" font-weight="500" fill="#c7d3e7">.75</text>
+</g>
+</svg>
