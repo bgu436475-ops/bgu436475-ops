@@ -26,5 +26,5 @@
 戴蓝色眼镜的是十七。骑过两次百公里的是我，骑行眼镜倒是他戴着更帅。
 
 <!-- baic-play:start -->
-[看完这 60 根 K 线，猜猜先「叮」还是先「咚」？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2026-12-28-candle)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
+[跟五一掷骰子抢椅子，掷几次我才有一半以上的胜算？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2026-12-29-dice)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
 <!-- baic-play:end -->

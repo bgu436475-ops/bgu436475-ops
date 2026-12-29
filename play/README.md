@@ -4,6 +4,7 @@
 
 | 日期 | 今天玩什么 | 从哪儿来的 |
 | --- | --- | --- |
+| 2026-12-29 | [跟五一掷骰子抢椅子，掷几次我才有一半以上的胜算？](./2026-12-29-dice/) | [James Grime · Curious dice](https://plus.maths.org/non-transitiv-dice) |
 | 2026-12-28 | [看完这 60 根 K 线，猜猜先「叮」还是先「咚」？](./2026-12-28-candle/) | [pandas OHLC](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.api.typing.Resampler.ohlc.html) × [TradingView](https://www.tradingview.com/pine-script-docs/concepts/strategies/) |
 | 2026-12-27 | [少抓一条新闻，怎么反而多留了一条？](./2026-12-27-news-trap/) | [AI 新闻 Bot](https://github.com/bgu436475-ops/Baic-AI-Message-Bot/blob/a9eb14db122b0f12036b411f7610d8ea366a0d85/src/ai_news_bot/dedupe.py#L13-L50) × [difflib](https://docs.python.org/3/library/difflib.html#difflib.SequenceMatcher.ratio) |
 | 2026-12-26 | [10 个人订骑行服，报价单怎么多了 16,380 元？](./2026-12-26-jersey/) | [Unicode NFKC](https://www.unicode.org/reports/tr15/) × [Python](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize) |
