@@ -4,6 +4,7 @@
 
 | 日期 | 今天玩什么 | 从哪儿来的 |
 | --- | --- | --- |
+| 2026-12-30 | [两次健身隔了 364 天，怎么就「一周两练」了？](./2026-12-30-gym-week/) | [Python · isocalendar](https://docs.python.org/zh-cn/3/library/datetime.html#datetime.date.isocalendar) |
 | 2026-12-29 | [跟五一掷骰子抢椅子，掷几次我才有一半以上的胜算？](./2026-12-29-dice/) | [James Grime · Curious dice](https://plus.maths.org/non-transitiv-dice) |
 | 2026-12-28 | [看完这 60 根 K 线，猜猜先「叮」还是先「咚」？](./2026-12-28-candle/) | [pandas OHLC](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.api.typing.Resampler.ohlc.html) × [TradingView](https://www.tradingview.com/pine-script-docs/concepts/strategies/) |
 | 2026-12-27 | [少抓一条新闻，怎么反而多留了一条？](./2026-12-27-news-trap/) | [AI 新闻 Bot](https://github.com/bgu436475-ops/Baic-AI-Message-Bot/blob/a9eb14db122b0f12036b411f7610d8ea366a0d85/src/ai_news_bot/dedupe.py#L13-L50) × [difflib](https://docs.python.org/3/library/difflib.html#difflib.SequenceMatcher.ratio) |
