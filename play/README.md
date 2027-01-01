@@ -4,6 +4,7 @@
 
 | 日期 | 今天玩什么 | 从哪儿来的 |
 | --- | --- | --- |
+| 2027-01-01 | [两家店的转化率都涨了，怎么还少了 40 单？](./2027-01-01-shop-mix/) | [斯坦福哲学百科 · 辛普森悖论](https://plato.stanford.edu/entries/paradox-simpson/) |
 | 2026-12-31 | [同一张车铃订单，怎么一个说要定制，一个说不用？](./2026-12-31-double-key/) | [QuoteCheck](https://github.com/bgu436475-ops/fde-workflow-advisor/blob/449662c19753b6228cda6afb3efcdc077ef751b4/quotecheck/cli.js#L28) × [SQLite](https://www.sqlite.org/json1.html#the_json_extract_function) |
 | 2026-12-30 | [两次健身隔了 364 天，怎么就「一周两练」了？](./2026-12-30-gym-week/) | [Python · isocalendar](https://docs.python.org/zh-cn/3/library/datetime.html#datetime.date.isocalendar) |
 | 2026-12-29 | [跟五一掷骰子抢椅子，掷几次我才有一半以上的胜算？](./2026-12-29-dice/) | [James Grime · Curious dice](https://plus.maths.org/non-transitiv-dice) |
