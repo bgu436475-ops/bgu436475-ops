@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="288" viewBox="0 0 800 288" shape-rendering="crispEdges">
+  <title>灰墙上，左边的准星隐身，右边的加了白色描边</title>
+  <rect width="800" height="288" fill="#757575"/>
+  <path fill="#606060" d="M0 0H800V12H0ZM0 276H800V288H0ZM398 0H402V288H398Z"/>
+  <path fill="#898989" d="M0 12H800V16H0ZM0 272H800V276H0ZM402 16H406V272H402Z"/>
+  <path fill="#505050" d="M24 28h10v10H24zM366 28h10v10h-10zM424 28h10v10h-10zM766 28h10v10h-10zM24 250h10v10H24zM366 250h10v10h-10zM424 250h10v10h-10zM766 250h10v10h-10z"/>
+  <path transform="translate(200 144)" fill="#757575" d="M-12 -60H12V-12H60V12H12V60H-12V12H-60V-12H-12Z"/>
+  <path transform="translate(600 144)" fill="#757575" stroke="#fff" stroke-width="10" d="M-12 -60H12V-12H60V12H12V60H-12V12H-60V-12H-12Z"/>
+</svg>

@@ -32,5 +32,5 @@
 戴蓝色眼镜的是十七。骑过两次百公里的是我，骑行眼镜倒是他戴着更帅。
 
 <!-- baic-play:start -->
-[两家店的转化率都涨了，怎么还少了 40 单？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2027-01-01-shop-mix)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
+[从山洞跑进雪地，准星偷偷换色了？](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play/2027-01-02-crosshair)　·　[白菜今天玩了啥 · 全部文章](https://github.com/bgu436475-ops/bgu436475-ops/tree/main/play)
 <!-- baic-play:end -->
